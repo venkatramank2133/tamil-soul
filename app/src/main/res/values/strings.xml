@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tamil Soul OS</string>
+    <string name="hero_title">TAMIL SOUL OS</string>
+    <string name="hero_subtitle">MANITHANAI KAAPPOM!</string>
+    <string name="hero_tagline">Total Size - Only 10 MB! Light = Fast!</string>
+
+    <string name="status_manithan_safe">STATUS: MANITHAN - SAFE</string>
+    <string name="status_robot_mode_on">STATUS: ROBOT MODE ON - Invisible!</string>
+
+    <!-- 1. Walkie Talkie -->
+    <string name="walkie_section_title">1. Walkie Talkie - PMR446</string>
+    <string name="walkie_press_to_talk">PRESS TO TALK</string>
+    <string name="walkie_release_to_send">TRANSMITTING… RELEASE TO SEND</string>
+    <string name="walkie_status_ready">Ready…</string>
+    <string name="walkie_status_talking">Talking… PMR446 Channel %1$d - Voice Going!</string>
+    <string name="walkie_status_sent">Voice Sent via Mesh! (Channel %1$d)</string>
+    <string name="walkie_status_mic_denied">Mic Permission Required for Voice Capture</string>
+    <string name="walkie_channel_label">CH %1$d (446.%2$s MHz)</string>
+
+    <!-- 2. GPS Offline Location -->
+    <string name="gps_section_title">2. GPS - Offline Location</string>
+    <string name="gps_get_location">GET MY LOCATION</string>
+    <string name="gps_locating">Locating via Satellite GPS…</string>
+    <string name="gps_status_not_yet">Location: Not Yet</string>
+    <string name="gps_status_coords">Lat: %1$.4f  Lon: %2$.4f</string>
+    <string name="gps_status_provider">Source: %1$s</string>
+    <string name="gps_status_denied">GPS: Please Allow Location</string>
+    <string name="gps_status_disabled">GPS: Turn on Device Location</string>
+
+    <!-- 3. Mesh Chain -->
+    <string name="mesh_section_title">3. Mesh Chain</string>
+    <string name="mesh_check_button">CHECK MESH</string>
+    <string name="mesh_status_checking">Mesh: Checking…</string>
+    <string name="mesh_status_ready">Mesh ON! Wi-Fi / Local Node Ready! You are now a Tower! (%1$d nearby)</string>
+    <string name="mesh_status_offline_node">Local Mesh Node Active (Zero Internet Mode) - %1$s</string>
+    <string name="mesh_status_radio_details">Wi-Fi: %1$s • Net: %2$s</string>
+
+    <!-- 4. Robot Mode + Shield -->
+    <string name="shield_section_title">4. ROBOT MODE + SHIELD</string>
+    <string name="shield_on_button">SHIELD ON</string>
+    <string name="shield_off_button">SHIELD OFF</string>
+    <string name="shield_status_off">Shield: OFF</string>
+    <string name="shield_status_on">SHIELD ON! No Tracking, No Server! You are Safe!</string>
+
+    <!-- 5. SOS Emergency -->
+    <string name="sos_section_title">5. SOS - Emergency</string>
+    <string name="sos_send_button">SOS - SEND HELP</string>
+    <string name="sos_reset_button">CLEAR SOS</string>
+    <string name="sos_share_button">SHARE VIA SYSTEM</string>
+    <string name="sos_status_sent">SOS SENT! Help is Coming! Location Shared to Nearby Drivers!</string>
+    <string name="sos_status_sent_with_coords">SOS SENT! Help is Coming! Coords (%1$.4f, %2$.4f) Queued on Mesh!</string>
+    <string name="sos_status_idle">Emergency Beacon Standby</string>
+
+    <!-- 6. Emergency Message -->
+    <string name="msg_section_title">6. Emergency Message</string>
+    <string name="msg_input_placeholder">Message Type பண்ணு Bro…</string>
+    <string name="msg_save_button">SAVE MESSAGE</string>
+    <string name="msg_blank_error">Blank-ஆ Save பண்ண முடியாது Bro!</string>
+    <string name="msg_saved_toast">Saved Bro!</string>
+    <string name="msg_empty_list">No saved messages yet. Save an offline emergency note above.</string>
+    <string name="msg_delete_cd">Delete message</string>
+    <string name="msg_use_in_sos_cd">Send message in SOS</string>
+</resources>

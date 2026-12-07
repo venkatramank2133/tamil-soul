@@ -1,0 +1,8 @@
+{
+  "name": "Tamil Soul OS",
+  "description": "Offline-first emergency communication console with PMR446 walkie-talkie, offline GPS, mesh chain, stealth shield mode, SOS alert, and saved emergency messages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
